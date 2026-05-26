@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Básica</title>
+    <style>
+        body {  
+            font-family: Arial, sans-serif;
+            margin: 50px;
+            background-color: #f7f9f9;
+        }
+        h1 {
+            color: #333;
+        }
+        h2 {
+            color: #555;
+        }
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
+        ul {
+            color: #666;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #007BFF;
+        }
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+         form {
+            margin-top: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+         input[type="submit"], button {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        label {
+            display: block;
+            margin-top: 20px;
+        }
+         select {
+            margin-top: 30px;
+            padding: 10px;
+        }
+        input[type="text"], input[type="email"] {
+            width: 50%;
+            padding: 10px;
+            margin-top: 10px;
+            box-sizing: border-box;
+        }
+        label[for="nombre"], label[for="email"] {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Acerca de mí</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    <h1>Bienvenido a mi página básica</h1>
+    <p>Esta es una página de ejemplo creada para mostrar la estructura básica de un documento HTML.</p>
+    <p> tambien quiero experimentar muvho para aprender a usar el lenguaje de marcado HTML, css y javascript
+        para crear páginas web interesantes, tambien les quiero dejar mis capacidades personales.</p>
+    <ul>
+        <li>actitud positiva</li>
+        <li>eficasia</li>
+        <li>generosidad 3</li>
+        <li>compañerismo</li>
+        <li>creatividad</li>
+        <li>resiliencia</li>
+        <li>empatía</li>
+        <li>trabajo en equipo</li>
+    </ul>
+    <p>quiero hacer esta simple encuesta para saber las personas que opinan sobre mis capacidades personales, por favor
+        respondan las siguientes preguntas:</p>
+        <h2> responde con sinceridad xfa</h2>
+        <form>
+            <label for="nombre">¿Cuál es tu nombre?</label><br>
+            <input type="text" id="nombre" name="nombre"><br><br>
+            <label for="email">¿Cuál es tu correo electrónico?</label><br>
+            <input type="email" id="email" name="email"><br><br>
+            <label for="actitud">¿Cómo calificarías mi actitud positiva?</label><br>
+            <input type="radio" id="actitud1" name="actitud" value="1"> 1<br>
+            <input type="radio" id="actitud2" name="actitud" value="2"> 2<br>
+            <input type="radio" id="actitud3" name="actitud" value="3"> 3<br>
+            <input type="radio" id="actitud4" name="actitud" value="4"> 4<br>
+            <input type="radio" id="actitud5" name="actitud" value="5"> 5<br><br>
+
+            <label for="eficacia">¿Cómo calificarías mi eficaciade 1 al 5?</label><br>
+            <input type="radio" id="eficacia1" name="eficacia" value="1"> 1<br>
+            <input type="radio" id="eficacia2" name="eficacia" value="2"> 2<br>
+            <input type="radio" id="eficacia3" name="eficacia" value="3"> 3<br>
+            <input type="radio" id="eficacia4" name="eficacia" value="4"> 4<br>
+            <input type="radio" id="eficacia5" name="eficacia" value="5"> 5<br><br>
+            <input type="submit" value="reiniciar">
+            <button type="button" onclick="alert('Gracias por tu respuesta!')">Enviar</button>
+        </form>
+        </form>
+        <section>
+            <h2>¿Qué actividad te gusta más?</h2>
+        <select>
+            <form>
+                <label for="opciones">Selecciona una opción que te llame la atencion:</label><br>
+                <option value="opcion1">bañarse</option>
+                <option value="opcion2">comer</option>
+                <option value="opcion3">dormir</option>
+                <option value="opcion4">jugar</option>
+                <option value="opcion5">estudiar</option>  
+            </form>
+        </select>
+    </header>
+    </body>
+</html>
